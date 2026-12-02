@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 [RequireComponent(typeof(Rigidbody))]
 public class movimnnto : MonoBehaviour
@@ -14,19 +15,20 @@ public class movimnnto : MonoBehaviour
         rb.freezeRotation = true; // evita che l'oggetto rotoli
     }
 
-    void Update()
-    {
-        // Legge l'input a ogni frame
-        float x = 0f;
-        float z = 0f;
+   void Update()
+{
+    if (Keyboard.current == null) return;
 
-        if (Input.GetKey(KeyCode.A)) x -= 1f;
-        if (Input.GetKey(KeyCode.D)) x += 1f;
-        if (Input.GetKey(KeyCode.W)) z += 1f;
-        if (Input.GetKey(KeyCode.S)) z -= 1f;
+    float x = 0f;
+    float z = 0f;
 
-        direzione = new Vector3(x, 0f, z).normalized;
-    }
+    if (Keyboard.current.aKey.isPressed) x -= 1f;
+    if (Keyboard.current.dKey.isPressed) x += 1f;
+    if (Keyboard.current.wKey.isPressed) z += 1f;
+    if (Keyboard.current.sKey.isPressed) z -= 1f;
+
+    direzione = (transform.right * x + transform.forward * z).normalized;
+}
 
     void FixedUpdate()
     {
