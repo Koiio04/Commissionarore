@@ -6,6 +6,7 @@ public class guardare : MonoBehaviour
     [SerializeField] private float sensibilita = 2f;
 
     private float rotazioneVerticale = 0f;
+    private float rotazioneOrizzontale = 0f; 
 
     void Start()
     {
