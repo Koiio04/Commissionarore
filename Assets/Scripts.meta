@@ -1,8 +1,14 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Scripts.meta
 guid: 12c2ceef35c98fc418c45963e3896591
 folderAsset: yes
 DefaultImporter:
+========
+guid: 051c5b9dc1c92dd4f8e3c102703f9de5
+NativeFormatImporter:
+>>>>>>>> 732b74fa45394d030cc17ffef6ad2988d77c463c:Assets/Resources/OVRBuildConfig.asset.meta
   externalObjects: {}
+  mainObjectFileID: 11400000
   userData: 
   assetBundleName: 
   assetBundleVariant: 
