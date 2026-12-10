@@ -1870,6 +1870,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5008083019478528849, guid: b7b07fa834f74914680a9b336fc03666, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1910900029}
+    - targetCorrespondingSourceObject: {fileID: 2629080962233964834, guid: b7b07fa834f74914680a9b336fc03666, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1875746963}
   m_SourcePrefab: {fileID: 100100000, guid: b7b07fa834f74914680a9b336fc03666, type: 3}
 --- !u!1 &1910900025 stripped
 GameObject:
@@ -1942,6 +1945,38 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4cd16238b9828384aafdeaf44ea2443b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FrenataArrestoMezzo
+--- !u!1 &1875746959 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2629080962233964834, guid: b7b07fa834f74914680a9b336fc03666, type: 3}
+  m_PrefabInstance: {fileID: 1910900024}
+  m_PrefabAsset: {fileID: 0}
+--- !u!54 &1875746963
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1875746959}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &2072042959
 GameObject:
   m_ObjectHideFlags: 0
