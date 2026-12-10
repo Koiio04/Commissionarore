@@ -153,6 +153,7 @@ PlayerSettings:
   preloadedAssets:
   - {fileID: 11400000, guid: c7da89ae16be3f543bac2a9f5f552a69, type: 2}
   - {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  - {fileID: -6009959920657610252, guid: 8d12240bb9c21934da222875b8604a0c, type: 2}
   - {fileID: -4439244536954420970, guid: 14dbcc324f189074a99f38525375261c, type: 2}
   metroInputSource: 0
   wsaTransparentSwapchain: 0
@@ -883,7 +884,13 @@ PlayerSettings:
   XboxOneXTitleMemory: 8
   XboxOneOverrideIdentityName: 
   XboxOneOverrideIdentityPublisher: 
-  cloudServicesEnabled: {}
+  cloudServicesEnabled:
+    Build: 0
+    Game Performance: 0
+    Legacy Analytics: 0
+    Purchasing: 0
+    UDP: 0
+    Unity Ads: 0
   luminIcon:
     m_Name: 
     m_ModelFolderPath: 
@@ -906,11 +913,11 @@ PlayerSettings:
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
   enableDirectStorage: 0
-  cloudProjectId: 4a945859-05d7-4e86-9208-1c60f000cb91
+  cloudProjectId: 3d6ead61-e8e2-49c9-b1ff-7b584e4e4f94
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
   projectName: Commissionarore
-  organizationId: koiio04
+  organizationId: unity_db8f193cb97b49ded293
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}
